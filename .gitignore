@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+
+# Chroma DB
+chroma_db/
+
+# Env
+.env
+
+# Test files
+test_doc.md
+*.wav
+*.mp3
+
+# macOS
+.DS_Store
